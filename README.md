@@ -15,13 +15,13 @@
 
 ## About me
 
-- 🤖 I build **agentic AI systems** — tool-using LLM agents, RAG pipelines and multi-step workflows with LangGraph — designed so their answers can be traced and trusted
-- 📊 I train and ship **machine learning models** — predictive maintenance, forecasting and churn prediction — and take them from notebook to API
-- 🔬 **Research Assistant** at the University of Colombo School of Computing (UCSC), working on AI for education
-- 📄 Co-author of an **IEEE ICAC 2025** paper on an ML-driven digital twin for wind turbines
-- 💼 Former **Software Engineering Intern** at Zebra Technologies — Android/Java features, C++ debugging on Linux
-- 🛠️ Strong software engineering foundation: microservices, REST APIs, Docker and CI/CD
-- 🌱 Currently exploring MLOps and data engineering — MLflow, Kafka, Airflow
+- 🤖 I build **agentic AI systems**
+- 📊 I train and ship **machine learning models**
+- 🔬 **Research Assistant** at the University of Colombo School of Computing (UCSC)
+- 📄 Co-author of an **IEEE ICAC 2025** paper
+- 💼 Former **Software Engineering Intern** at Zebra Technologies
+- 🛠️ Strong software engineering foundation
+- 🌱 Currently exploring MLOps and data engineering
 
 ---
 

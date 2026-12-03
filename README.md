@@ -126,7 +126,7 @@ Final-year research: real-time optimisation and maintenance of wind turbines usi
 
 | Role | Organisation | When |
 |---|---|---|
-| Research Assistant (AI for education) | University of Colombo School of Computing | Oct 2026 – present |
+| Research Assistant (AI for education) | University of Colombo School of Computing | Jun 2026 – present |
 | Software Engineering Intern | Zebra Technologies, Colombo | Jul 2024 – Jan 2025 |
 
 ## Education &amp; publication

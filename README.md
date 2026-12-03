@@ -7,6 +7,7 @@
 </p>
 
 <p align="center">
+  <a href="https://www.linkedin.com/in/chathuni-nupearachchi-540053225/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://ieeexplore.ieee.org/document/11361537"><img src="https://img.shields.io/badge/IEEE-Published%20paper-00629B?style=for-the-badge&logo=ieee&logoColor=white" alt="IEEE paper"/></a>
 </p>
 
